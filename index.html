@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FINAL GOMEZ ESPINOSA</title>
+
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    rel="stylesheet"
+  />
+
+ 
+  <link rel="stylesheet" href="./estilos/styles.css" />
+
+  
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+</head>
+<body class="bg-light">
+
+  <header>
+    <nav class="navbar navbar-expand-md bg-white shadow-sm py-3">
+      <div class="container-md">
+        <a
+          class="navbar-brand fw-bold text-uppercase tracking-tight"
+          href="#hero"
+        >
+          Salty Lines
+        </a>
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+            <li class="nav-item">
+              <a class="nav-link text-uppercase" href="#hero">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-uppercase" href="#destinos">Destinos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-uppercase" href="#experiencias">Experiencias</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-uppercase" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+
+          <button
+            class="btn btn-primary ms-md-3 mt-3 mt-md-0 text-uppercase"
+            type="button"
+            data-bs-toggle="modal"
+            data-bs-target="#bookingModal"
+          >
+            Reservar
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="py-5 bg-hero">
+      <div class="container-md">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-6">
+            <h1
+              id="hero-title"
+              class="display-5 fw-bold text-uppercase mb-3 text-md-start text-center"
+            >
+              Surf Trips Curados
+            </h1>
+            <p class="hero-subtitle text-md-start text-center mb-4">
+              Diseñamos viajes de surf en grupo para explorar olas nuevas,
+              comer rico y compartir fogones frente al mar. Vos solo traé las
+              ganas de remar.
+            </p>
+
+            <div
+              class="d-flex flex-column flex-sm-row gap-3 justify-content-md-start justify-content-center"
+            >
+              <button
+                class="btn btn-primary px-4 text-uppercase"
+                type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#bookingModal"
+              >
+                Empezar mi viaje
+              </button>
+              <a
+                href="#destinos"
+                class="btn btn-outline-light btn-outline-custom text-uppercase"
+              >
+                Ver destinos
+              </a>
+            </div>
+
+            <p class="fst-italic mt-4 text-md-start text-center">
+              “La ola perfecta no es una sola: es la que compartís.”
+            </p>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div
+              class="hero-image-wrapper rounded-4 shadow-lg border border-2 border-primary"
+            >
+              <img
+                src="./imagenes/grupo1.jpg"
+                class="img-fluid rounded-4 shadow-lg"
+                alt="Surf Trip Salty Lines"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinos" class="py-5 bg-white">
+      <div class="container-md">
+        <div class="text-center mb-5">
+          <h2 class="section-title text-uppercase fw-bold mb-2">
+            Destinos destacados
+          </h2>
+          <p class="mb-0">
+            Spots seleccionados para distintos niveles, desde las primeras
+            espumas hasta point breaks clásicos.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <article
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="./imagenes/Chapadmalal-Buenos-Aires-08.webp"
+                class="card-img-top rounded-4 shadow-lg"
+                alt="Chapadmalal"
+              />
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold text-uppercase mb-2">
+                  Chapadmalal
+                </h3>
+                <p class="card-text mb-3">
+                  Reef relajado y olas largas para practicar take-off con
+                  calma. Ideal como primer viaje de surf.
+                </p>
+                <p class="text-uppercase text-muted small mb-0">
+                  Nivel: principiante / intermedio
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article
+              class="card h-100 border border-1 border-primary shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="./imagenes/PORTU.webp"
+                class="card-img-top rounded-4 shadow-lg"
+                alt="Playa amplia con olas y casitas al fondo"
+              />
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold text-uppercase mb-2">
+                  Costa portuguesa
+                </h3>
+                <p class="card-text mb-3">
+                  Pueblos costeros, cafés pequeños y un beach break distinto
+                  cada día según el parte de olas.
+                </p>
+                <p class="text-uppercase text-muted small mb-0">
+                  Nivel: intermedio
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article
+              class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden bg-light"
+            >
+              <img
+                src="./imagenes/HAWAII.jpeg"
+                class="card-img-top rounded-4 shadow-lg"
+                alt="Hawaii"
+              />
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold text-uppercase mb-2">
+                  Hawaii
+                </h3>
+                <p class="card-text mb-3">
+                  Para quienes ya dominan el take-off tardío y quieren probar
+                  secciones más rápidas y técnicas.
+                </p>
+                <p class="text-uppercase text-muted small mb-0">
+                  Nivel: intermedio / avanzado
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencias" class="py-5 bg-soft-blue">
+      <div class="container-md">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-6">
+            <h2 class="section-title text-uppercase fw-bold mb-3">
+              Más que un surf camp
+            </h2>
+            <p class="mb-3">
+              Cada viaje está pensado como una pequeña comunidad temporal:
+              cocinamos juntos, revisamos videos de las sesiones y
+              planificamos el siguiente día en función del mar.
+            </p>
+            <p class="mb-3">
+              Armamos grupos reducidos para que siempre haya espacio en la
+              ola y tiempo de feedback uno a uno. El objetivo es que vuelvas
+              con recuerdos, pero también con progreso real en tu surf.
+            </p>
+
+            <ul class="list-unstyled mb-4">
+              <li class="mb-2">
+                <span class="fw-bold text-uppercase">Grupos:</span>
+                máximo 8 personas.
+              </li>
+              <li class="mb-2">
+                <span class="fw-bold text-uppercase">Incluye:</span> coaching
+                en el agua, análisis de video, desayunos y transporte local.
+              </li>
+              <li class="mb-2">
+                <span class="fw-bold text-uppercase">Opcional:</span> yoga
+                suave al amanecer y talleres de shape básico.
+              </li>
+            </ul>
+
+            <a
+              href="#contacto"
+              class="btn btn-primary text-uppercase px-4"
+            >
+              Consultar próximos viajes
+            </a>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div
+                  class="rounded-4 overflow-hidden shadow-sm border border-1 border-primary"
+                >
+                  <img
+                    src="./imagenes/SURFTRIP.jpg"
+                    class="img-fluid rounded-4 shadow-lg"
+                    alt="Surfista"
+                  />
+                </div>
+              </div>
+              <div class="col-6 d-flex flex-column gap-3">
+                <div
+                  class="rounded-4 overflow-hidden shadow-sm border border-0"
+                >
+                  <img
+                    src="./imagenes/van.jpg"
+                    class="img-fluid rounded-4 shadow-lg"
+                    alt="Van Trip"
+                  />
+                </div>
+                <div
+                  class="rounded-4 overflow-hidden shadow shadow-lg border border-0"
+                >
+                  <img
+                    src="./imagenes/grupo.jpg"
+                    class="img-fluid rounded-4 shadow-lg"
+                    alt="Grupo en el Mar"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div
+        class="container-md border border-2 border-primary rounded-4 p-4 p-md-5 shadow-sm"
+      >
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-8">
+            <h2 class="section-title text-uppercase fw-bold mb-2">
+              ¿Es para tu nivel?
+            </h2>
+            <p class="mb-0">
+              Antes de reservar, te pedimos que completes un breve formulario
+              para ubicar tu nivel de surf, tu experiencia en el mar y tus
+              expectativas de viaje. Así armamos grupos equilibrados y una
+              experiencia segura para todos.
+            </p>
+          </div>
+          <div class="col-12 col-md-4 text-md-end text-center">
+            <button
+              class="btn btn-primary px-4 text-uppercase"
+              type="button"
+              data-bs-toggle="modal"
+              data-bs-target="#bookingModal"
+            >
+              Completar ficha
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="bg-dark text-light py-4">
+    <div class="container-md">
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <h3 class="h5 fw-bold text-uppercase mb-3">
+            Salty Lines · Surf Trips
+          </h3>
+          <p class="mb-2">
+            Viajes de surf curados en grupo, con foco en progreso técnico,
+            buena comida y paisajes que dan ganas de quedarse.
+          </p>
+          
+        </div>
+
+        <div class="col-12 col-md-3">
+          <h4 class="h6 text-uppercase fw-bold mb-3">Secciones</h4>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <a
+                href="#hero"
+                class="text-decoration-none text-light text-capitalize"
+              >
+                Inicio
+              </a>
+            </li>
+            <li class="mb-1">
+              <a
+                href="#destinos"
+                class="text-decoration-none text-light text-capitalize"
+              >
+                Destinos
+              </a>
+            </li>
+            <li class="mb-1">
+              <a
+                href="#experiencias"
+                class="text-decoration-none text-light text-capitalize"
+              >
+                Experiencias
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-3">
+          <h4 class="h6 text-uppercase fw-bold mb-3">Próximas salidas</h4>
+          <p class="mb-1">Costa portuguesa · Abril</p>
+          <p class="mb-1">Chapadmalal · Julio</p>
+          <p class="mb-0">Reef intenso · Noviembre</p>
+        </div>
+      </div>
+      <p class="text-center small mb-0 mt-4">
+        <a
+          href="mailto:viajes@saltylinesurftrips.com"
+          class="text-decoration-none text-light"
+        >
+          viajes@saltylinesurftrips.com
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <div
+    class="modal fade"
+    id="bookingModal"
+    tabindex="-1"
+    aria-labelledby="bookingModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 shadow-lg">
+        <div class="modal-header">
+          <h5
+            class="modal-title text-uppercase fw-bold"
+            id="bookingModalLabel"
+          >
+            Empecemos tu surf trip
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-3">
+            Contanos brevemente tu nivel de surf y desde dónde viajarías. Te
+            vamos a responder con propuestas de grupo y fechas disponibles.
+          </p>
+          <form class="row g-3">
+            <div class="col-12">
+              <label for="nombre" class="form-label">Nombre</label>
+              <input
+                type="text"
+                class="form-control"
+                id="nombre"
+                placeholder="Tu nombre"
+              />
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="nivel" class="form-label">Nivel aproximado</label>
+              <select class="form-select" id="nivel">
+                <option selected>Elijo mi nivel...</option>
+                <option>Principiante</option>
+                <option>Intermedio</option>
+                <option>Avanzado</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="origen" class="form-label">Ciudad de origen</label>
+              <input
+                type="text"
+                class="form-control"
+                id="origen"
+                placeholder="Ej: Buenos Aires"
+              />
+            </div>
+            <div class="col-12">
+              <label for="mensaje" class="form-label">Mensaje</label>
+              <textarea
+                class="form-control"
+                id="mensaje"
+                rows="3"
+                placeholder="Qué tipo de viaje buscás, fechas tentativas, etc."
+              ></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+          <button type="button" class="btn btn-primary">
+            Enviar consulta
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
